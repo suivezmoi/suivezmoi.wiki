@@ -9,3 +9,4 @@
 3. 爱扑出游 https://itunes.apple.com/cn/app/ai-pu-chu-you-lu-you-qu-na/id992015203?mt=8
 4. 丸子地球 http://www.wanzi.cc/
 5. 路族网 http://www.lzoo.com/
+6. Vayable https://www.vayable.com/
