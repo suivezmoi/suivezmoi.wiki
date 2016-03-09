@@ -10,3 +10,7 @@
 4. 丸子地球 http://www.wanzi.cc/
 5. 路族网 http://www.lzoo.com/
 6. Vayable https://www.vayable.com/
+7. 你来出境游 http://www.nilai.com/
+8. 鲜旅客　http://www.xianlvke.com/
+9. 收留我 http://www.shou65.com/
+10. Ventoura http://www.ventoura.com/
