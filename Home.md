@@ -14,3 +14,6 @@
 8. 鲜旅客　http://www.xianlvke.com/
 9. 收留我 http://www.shou65.com/
 10. Ventoura http://www.ventoura.com/
+
+# Ref
+1. P2P旅游应用“收留我”产品分析报告 http://www.woshipm.com/evaluating/179051.html
